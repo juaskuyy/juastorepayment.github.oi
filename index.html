@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Payment JuaStore</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background: radial-gradient(circle,#111133,#000);
+    color:white;
+    padding:20px;
+}
+
+
+/* RGB EFFECT */
+
+@keyframes rgb{
+
+0%{
+color:#00ffff;
+text-shadow:0 0 15px #00ffff;
+}
+
+50%{
+color:#ff00ff;
+text-shadow:0 0 15px #ff00ff;
+}
+
+100%{
+color:#00ff66;
+text-shadow:0 0 15px #00ff66;
+}
+
+}
+
+
+/* HEADER */
+
+.header{
+
+text-align:center;
+margin-bottom:25px;
+
+}
+
+.header h1{
+
+font-size:35px;
+animation:rgb 1s infinite alternate;
+
+}
+
+.header p{
+
+margin-top:10px;
+font-size:18px;
+color:#ddd;
+
+}
+
+
+/* INFO BOX */
+
+.info{
+
+max-width:700px;
+margin:20px auto;
+
+background:#111;
+
+padding:20px;
+
+border-radius:20px;
+
+border:2px solid #ffcc00;
+
+box-shadow:0 0 20px #ffcc00;
+
+text-align:center;
+
+font-size:18px;
+line-height:1.8;
+
+}
+
+
+/* PAYMENT CARD */
+
+.card{
+
+max-width:700px;
+
+margin:25px auto;
+
+background:#111;
+
+border-radius:25px;
+
+padding:25px;
+
+border:2px solid #00ffff;
+
+box-shadow:0 0 25px #00ffff;
+
+text-align:center;
+
+}
+
+
+.card h2{
+
+font-size:28px;
+
+margin-bottom:15px;
+
+animation:rgb 1s infinite alternate;
+
+}
+
+
+.card p{
+
+font-size:18px;
+
+line-height:1.8;
+
+}
+
+
+/* QRIS IMAGE */
+
+.qris{
+
+width:250px;
+
+max-width:100%;
+
+border-radius:15px;
+
+border:3px solid #fff;
+
+margin:15px auto;
+
+box-shadow:0 0 20px #00ffff;
+
+}
+
+
+/* FOOTER */
+
+.footer{
+
+margin-top:30px;
+
+text-align:center;
+
+color:#aaa;
+
+font-size:14px;
+
+}
+
+
+/* MOBILE */
+
+@media(max-width:600px){
+
+.header h1{
+
+font-size:25px;
+
+}
+
+.header p{
+
+font-size:15px;
+
+}
+
+.card h2{
+
+font-size:22px;
+
+}
+
+.card p{
+
+font-size:16px;
+
+}
+
+.info{
+
+font-size:16px;
+
+}
+
+.qris{
+
+width:200px;
+
+}
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- HEADER -->
+
+<div class="header">
+
+<h1>
+💳 PAYMENT JUASTORE 💳
+</h1>
+
+<p>
+Pilih metode pembayaran favoritmu ⚡
+</p>
+
+</div>
+
+
+
+<!-- INFO -->
+
+<div class="info">
+
+🔥 Transfer sesuai total pesanan<br>
+
+💸 FREE biaya admin untuk semua metode pembayaran<br>
+
+✅ Setelah transfer kirim bukti pembayaran ke admin
+
+</div>
+
+
+
+<!-- QRIS -->
+
+<div class="card">
+
+<h2>
+📷 QRIS
+</h2>
+
+<img src="qris.png" class="qris">
+
+<p>
+Scan QRIS untuk melakukan pembayaran
+</p>
+
+</div>
+
+
+
+<!-- DANA -->
+
+<div class="card">
+
+<h2>
+💙 DANA
+</h2>
+
+<p>
+
+Nomor DANA:<br>
+<b>085111662004</b>
+
+</p>
+
+</div>
+
+
+
+<!-- GOPAY -->
+
+<div class="card">
+
+<h2>
+🟢 GOPAY
+</h2>
+
+<p>
+
+Nomor GoPay:<br>
+<b>085111662004</b>
+
+</p>
+
+</div>
+
+
+
+<!-- BCA -->
+
+<div class="card">
+
+<h2>
+🏦 BANK BCA
+</h2>
+
+<p>
+
+Nomor Rekening:<br>
+<b>5470984572</b><br>
+
+Atas Nama:<br>
+<b>Y*** J****A</b>
+
+</p>
+
+</div>
+
+
+
+<!-- FOOTER -->
+
+<div class="footer">
+
+🐨 JuaStore Premium Apps & Top Up Game 🐨<br>
+
+Terima kasih telah berbelanja di JuaStore 🩶
+
+</div>
+
+
+</body>
+
+</html>
